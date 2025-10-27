@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: pitbox
+    runtime: node
+    region: oregon  # Choose: oregon (US West), frankfurt (EU), singapore (Asia)
+    plan: free      # Options: free, starter ($7/mo), standard ($25/mo)
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NEXT_PUBLIC_SUPABASE_URL
+        sync: false  # Set manually in Render dashboard
+      - key: NEXT_PUBLIC_SUPABASE_ANON_KEY
+        sync: false  # Set manually in Render dashboard

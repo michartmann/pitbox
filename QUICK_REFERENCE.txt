@@ -1,0 +1,77 @@
+═══════════════════════════════════════════════════════════════════════
+                    PITBOX - QUICK REFERENCE
+═══════════════════════════════════════════════════════════════════════
+
+🌐 APPLICATION URLS:
+  Local:   http://localhost:3001
+  Network: http://192.168.0.72:3001
+
+📁 IMPORTANT FILES:
+  .env.local                    - Supabase credentials (edit this!)
+  SETUP_NOW.md                  - Step-by-step setup guide
+  SUPABASE_SETUP.md            - Detailed Supabase guide
+  QUICKSTART.md                - 5-minute quick start
+  README.md                    - Full documentation
+  
+  Database:
+  supabase/migrations/20250127000000_initial_schema.sql - Run in Supabase
+  supabase/seed.sql                                     - Sample data
+
+🔧 COMMANDS:
+  npm run dev      - Start development server
+  npm run build    - Build for production
+  npm run lint     - Run linter
+  ./setup-supabase.sh - Interactive Supabase setup
+
+📊 DATABASE TABLES:
+  users            - User accounts with roles
+  driver_profiles  - Driver information
+  teams            - Team management
+  tracks           - UAE karting tracks (4 seeded)
+  events           - Race weekends & practice days (6 seeded)
+  registrations    - Event sign-ups
+  event_packs      - Event information sheets
+
+🎨 DESIGN SYSTEM:
+  Primary:    #0077B6 (Blue)
+  Background: #FFFFFF (White)
+  Surface:    #F5F7FA (Light Gray)
+  Font:       Manrope
+  Transitions: 200-300ms ease-in-out
+
+🔐 SUPABASE SETUP CHECKLIST:
+  □ Create project at supabase.com
+  □ Run: 20250127000000_initial_schema.sql
+  □ Run: seed.sql (optional)
+  □ Get: Project URL & anon key
+  □ Edit: .env.local with real values
+  □ Restart: npm run dev
+
+✅ WORKING FEATURES:
+  ✓ Email/OTP authentication
+  ✓ Role selection (Driver, Parent, Team Owner)
+  ✓ Event calendar with filtering
+  ✓ Event details with track info
+  ✓ Responsive mobile design
+
+🚧 COMING SOON (Phase 2):
+  - Driver profile management
+  - Event registration
+  - Team owner dashboard
+  - Event creation
+  - Live rosters
+
+🆘 HELP:
+  Error: "Supabase client error"
+  → Check .env.local has real values (not "placeholder")
+  
+  Error: "No events found"
+  → Run seed.sql in Supabase SQL Editor
+  
+  Error: "OTP not arriving"
+  → Check spam folder or disable email confirmation in Supabase
+
+═══════════════════════════════════════════════════════════════════════
+                    NEXT STEP: Setup Supabase!
+        Open SETUP_NOW.md or run ./setup-supabase.sh
+═══════════════════════════════════════════════════════════════════════
